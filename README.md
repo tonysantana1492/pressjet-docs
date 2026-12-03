@@ -1,8 +1,9 @@
-# PressJet documentation deployment
+# PressJet documentation redirects
 
-The source is [Markdown in the PressJet repository](https://github.com/tonysantana1492/pressjet/tree/main/docs).
-This repository builds it for [docs.pressjet.dev](https://docs.pressjet.dev/) via GitHub Pages.
+[PressJet documentation](https://pressjet.dev/docs/) is published by the product repository.
+This Pages site forwards existing links from `docs.pressjet.dev` to the corresponding guide.
+`paths.txt` lists the routes from the old sitemap. The fallback handles additional browser
+bookmarks. Redirects preserve the path, query string and fragment in a browser.
 
-The workflow refreshes daily. Run **Publish documentation** from the Actions tab to publish
-a merged documentation change immediately. The product site's [docs mirror](https://pressjet.dev/docs/)
-is rebuilt by the PressJet repository's Website workflow.
+The custom domain currently points to GitHub Pages. Retire this repository after the domain
+serves a permanent HTTPS redirect independently and a nested guide URL has been verified.
